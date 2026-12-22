@@ -2,10 +2,10 @@
 namespace DataCleaning\Job;
 
 use Doctrine\DBAL\Connection;
+use Doctrine\DBAL\ParameterType;
 use Omeka\Api\Adapter\ResourceTitleHydrator;
 use Omeka\Job\AbstractJob;
 use Omeka\Job\Exception;
-use PDO;
 
 class CleanDataJob extends AbstractJob
 {
@@ -34,7 +34,7 @@ class CleanDataJob extends AbstractJob
                 ($auditColumn !== $targetAuditColumn) ? sprintf(', %s = NULL', $auditColumn) : '',
                 $auditColumn
             );
-            $connection->executeUpdate(
+            $connection->executeStatement(
                 $sql,
                 [
                     $toString,
@@ -46,12 +46,12 @@ class CleanDataJob extends AbstractJob
                     $resourceIds,
                 ],
                 [
-                    PDO::PARAM_STR,
-                    PDO::PARAM_INT,
-                    PDO::PARAM_STR,
-                    PDO::PARAM_STR,
-                    PDO::PARAM_INT,
-                    PDO::PARAM_STR,
+                    ParameterType::STRING,
+                    ParameterType::INTEGER,
+                    ParameterType::STRING,
+                    ParameterType::STRING,
+                    ParameterType::INTEGER,
+                    ParameterType::STRING,
                     Connection::PARAM_INT_ARRAY,
                 ]
             );
@@ -67,7 +67,7 @@ class CleanDataJob extends AbstractJob
                 AND resource_id IN (?)',
                 $auditColumn
             );
-            $connection->executeUpdate(
+            $connection->executeStatement(
                 $sql,
                 [
                     $string,
@@ -76,9 +76,9 @@ class CleanDataJob extends AbstractJob
                     $resourceIds,
                 ],
                 [
-                    PDO::PARAM_STR,
-                    PDO::PARAM_INT,
-                    PDO::PARAM_STR,
+                    ParameterType::STRING,
+                    ParameterType::INTEGER,
+                    ParameterType::STRING,
                     Connection::PARAM_INT_ARRAY,
                 ]
             );

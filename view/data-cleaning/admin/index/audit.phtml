@@ -103,7 +103,7 @@ To:
             </thead>
             <tbody>
                 <?php $i = 0; ?>
-                <?php while ($string = $stringsStmt->fetch()): ?>
+                <?php while ($string = $stringsStmt->fetchNumeric()): ?>
                 <tr id="<?php echo sprintf('row-%s', $i++); ?>" >
                     <td><?php echo $string[0]; ?></td>
                     <td style="word-break: break-all;"><?php echo $this->escapeHtml($string[1]); ?></td>

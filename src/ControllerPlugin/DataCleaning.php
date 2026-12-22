@@ -3,8 +3,7 @@ namespace DataCleaning\ControllerPlugin;
 
 use DataCleaning\DataType\Unknown;
 use Doctrine\DBAL\Connection;
-use Doctrine\DBAL\FetchMode;
-use PDO;
+use Doctrine\DBAL\ParameterType;
 use Laminas\Mvc\Controller\Plugin\AbstractPlugin;
 use Laminas\ServiceManager\Exception\ServiceNotFoundException;
 use Laminas\ServiceManager\ServiceLocatorInterface;
@@ -83,9 +82,8 @@ class DataCleaning extends AbstractPlugin
         $stringsStmt = $conn->executeQuery(
             $sql,
             [$resourceIds, $propertyId, $dataTypeName],
-            [Connection::PARAM_INT_ARRAY, PDO::PARAM_INT, PDO::PARAM_STR]
+            [Connection::PARAM_INT_ARRAY, ParameterType::INTEGER, ParameterType::STRING]
         );
-        $stringsStmt->setFetchMode(FetchMode::NUMERIC);
 
         // Get the unique strings count.
         $sql = sprintf('
@@ -101,8 +99,8 @@ class DataCleaning extends AbstractPlugin
         $stringsUniqueCount = $conn->executeQuery(
             $sql,
             [$resourceIds, $propertyId, $dataTypeName],
-            [Connection::PARAM_INT_ARRAY, PDO::PARAM_INT, PDO::PARAM_STR]
-        )->fetchColumn();
+            [Connection::PARAM_INT_ARRAY, ParameterType::INTEGER, ParameterType::STRING]
+        )->fetchOne();
 
         // Get the total strings count.
         $sql = sprintf('
@@ -117,8 +115,8 @@ class DataCleaning extends AbstractPlugin
         $stringsTotalCount = $conn->executeQuery(
             $sql,
             [$resourceIds, $propertyId, $dataTypeName],
-            [Connection::PARAM_INT_ARRAY, PDO::PARAM_INT, PDO::PARAM_STR]
-        )->fetchColumn();
+            [Connection::PARAM_INT_ARRAY, ParameterType::INTEGER, ParameterType::STRING]
+        )->fetchOne();
 
         return [$stringsStmt, $stringsUniqueCount, $stringsTotalCount];
     }
