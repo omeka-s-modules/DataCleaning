@@ -24,7 +24,7 @@ class AuditForm extends Form
             'attributes' => [
                 'id' => 'resource_name',
             ],
-       ]);
+        ]);
         $this->add([
             'type' => LaminasElement\Hidden::class,
             'name' => 'resource_query',
@@ -34,7 +34,7 @@ class AuditForm extends Form
             'attributes' => [
                 'id' => 'resource_query',
             ],
-       ]);
+        ]);
         $this->add([
             'type' => LaminasElement\Hidden::class,
             'name' => 'audit_column',
@@ -44,7 +44,7 @@ class AuditForm extends Form
             'attributes' => [
                 'id' => 'audit_column',
             ],
-       ]);
+        ]);
         $this->add([
             'type' => LaminasElement\Hidden::class,
             'name' => 'property_id',
@@ -74,7 +74,7 @@ class AuditForm extends Form
             'attributes' => [
                 'id' => 'target_audit_column',
             ],
-       ]);
+        ]);
         $this->add([
             'type' => LaminasElement\Hidden::class,
             'name' => 'target_property_id',

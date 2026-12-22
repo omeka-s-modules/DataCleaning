@@ -4,17 +4,17 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Rivo Zängov <eraser@eraser.ee>, 2021
+# Rivo Zängov <eraser@eraser.ee>, 2025
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2022-12-12 12:07-0500\n"
+"POT-Creation-Date: 2026-12-22 16:08-0500\n"
 "PO-Revision-Date: 2020-07-08 22:19+0000\n"
-"Last-Translator: Rivo Zängov <eraser@eraser.ee>, 2021\n"
-"Language-Team: Estonian (https://www.transifex.com/omeka/teams/14184/et/)\n"
+"Last-Translator: Rivo Zängov <eraser@eraser.ee>, 2025\n"
+"Language-Team: Estonian (https://app.transifex.com/omeka/teams/14184/et/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -94,7 +94,7 @@ msgstr ""
 
 #: view/data-cleaning/admin/index/audit.phtml:58
 msgid "Data type"
-msgstr ""
+msgstr "Andmete liik"
 
 #: view/data-cleaning/admin/index/audit.phtml:63
 msgid "From:"
@@ -239,6 +239,14 @@ msgstr "Andmete liik: %s (%s)"
 msgid "To"
 msgstr ""
 
+#: src/Controller/Admin/IndexController.php:149
+msgid ""
+"Cleaning data. This may take a while. You may refresh this page for status "
+"updates."
+msgstr ""
+"Andmete puhastamine. See võib veidi aega võtta. Oleku uuenduse nägemiseks "
+"värskenda lehekülge."
+
 #: src/Form/PrepareAuditForm.php:25
 msgid "Select the resource type to audit."
 msgstr "Vali ressursi liik, mida auditeerida."
@@ -251,6 +259,8 @@ msgstr "Ressursi päring"
 msgid ""
 "Enter a search query to filter the resources. No query means all resources."
 msgstr ""
+"Sisesta otsingupäring, et filtreerida resursse. Päringu mitte tegemise puhul"
+" rakendatakse kõigile resurssidele."
 
 #: src/Form/PrepareAuditForm.php:50
 msgid "Select the property to audit."
@@ -313,15 +323,9 @@ msgid ""
 "Select the data type that corrections will be stored as. You do not need to "
 "select a target if it is the same as the data type above."
 msgstr ""
+"Vali andmete liik, milles parandused salvestatakse. Sihtliiki ei pea valima,"
+" kui see on sama andmete liik, mis on üleval valitud."
 
 #: src/Form/PrepareAuditForm.php:141
 msgid "Select a target data type"
 msgstr "Vali sihtandmete liik"
-
-#: src/Controller/Admin/IndexController.php:138
-msgid ""
-"Cleaning data. This may take a while. You may refresh this page for status "
-"updates."
-msgstr ""
-"Andmete puhastamine. See võib veidi aega võtta. Oleku uuenduse nägemiseks "
-"värskenda lehekülge."

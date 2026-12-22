@@ -4,19 +4,20 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Laurent Aucher <laurent.aucher@u-paris.fr>, 2020
+# 47ed1b75648732e016b10c0c332d056a_82c9087 <0c70d8bc17ff8f51f46b1a73348c82a9_468884>, 2020
 # Laurent Thomas, 2020
 # Pols12 <poltron54@gmail.com>, 2021
+# Daniel Berthereau <daniel.transifex@berthereau.net>, 2024
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2022-12-12 12:07-0500\n"
+"POT-Creation-Date: 2026-12-22 16:08-0500\n"
 "PO-Revision-Date: 2020-07-08 22:19+0000\n"
-"Last-Translator: Pols12 <poltron54@gmail.com>, 2021\n"
-"Language-Team: French (https://www.transifex.com/omeka/teams/14184/fr/)\n"
+"Last-Translator: Daniel Berthereau <daniel.transifex@berthereau.net>, 2024\n"
+"Language-Team: French (https://app.transifex.com/omeka/teams/14184/fr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -132,7 +133,7 @@ msgstr "Tout restaurer"
 
 #: view/data-cleaning/admin/index/audit.phtml:98
 msgid "Count"
-msgstr "Numéro"
+msgstr "Nombre"
 
 #: view/data-cleaning/admin/index/audit.phtml:99
 #, php-format
@@ -241,6 +242,14 @@ msgstr "Type de données : %s (%s)"
 msgid "To"
 msgstr "À"
 
+#: src/Controller/Admin/IndexController.php:149
+msgid ""
+"Cleaning data. This may take a while. You may refresh this page for status "
+"updates."
+msgstr ""
+"Nettoyage des données en cours. Cela peut prendre un moment. Vous pouvez "
+"rafraichir la page pour mettre à jour l’état."
+
 #: src/Form/PrepareAuditForm.php:25
 msgid "Select the resource type to audit."
 msgstr "Choisir le type de ressource à auditer."
@@ -326,11 +335,3 @@ msgstr ""
 #: src/Form/PrepareAuditForm.php:141
 msgid "Select a target data type"
 msgstr "Choisir un type de donnée cible"
-
-#: src/Controller/Admin/IndexController.php:138
-msgid ""
-"Cleaning data. This may take a while. You may refresh this page for status "
-"updates."
-msgstr ""
-"Nettoyage des données en cours. Cela peut prendre un moment. Vous pouvez "
-"rafraichir la page pour mettre à jour l’état."

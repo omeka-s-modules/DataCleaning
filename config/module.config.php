@@ -55,7 +55,7 @@ return [
                         'type' => Segment::class,
                         'options' => [
                             'route' => '/data-cleaning/:controller[/:action]',
-                             'constraints' => [
+                            'constraints' => [
                                 'controller' => '[a-zA-Z][a-zA-Z0-9_-]*',
                                 'action' => '[a-zA-Z][a-zA-Z0-9_-]*',
                             ],
@@ -64,7 +64,7 @@ return [
                                 'controller' => 'index',
                                 'action' => 'index',
                             ],
-                       ],
+                        ],
                     ],
                 ],
             ],

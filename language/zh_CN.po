@@ -11,10 +11,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2022-12-12 12:07-0500\n"
+"POT-Creation-Date: 2026-12-22 16:08-0500\n"
 "PO-Revision-Date: 2020-07-08 22:19+0000\n"
 "Last-Translator: Hong Zhang <zhangh@unlv.nevada.edu>, 2021\n"
-"Language-Team: Chinese (China) (https://www.transifex.com/omeka/teams/14184/zh_CN/)\n"
+"Language-Team: Chinese (China) (https://app.transifex.com/omeka/teams/14184/zh_CN/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -226,6 +226,12 @@ msgstr "数据累心：%s（%s）"
 msgid "To"
 msgstr "发送至"
 
+#: src/Controller/Admin/IndexController.php:149
+msgid ""
+"Cleaning data. This may take a while. You may refresh this page for status "
+"updates."
+msgstr "净化数据。这可能需要一段时间。您可以刷新此页查看状态更新。"
+
 #: src/Form/PrepareAuditForm.php:25
 msgid "Select the resource type to audit."
 msgstr "选择需审计的资源类型。"
@@ -300,9 +306,3 @@ msgstr "选择将存储更正的数据类型。如果上面的审计列相同的
 #: src/Form/PrepareAuditForm.php:141
 msgid "Select a target data type"
 msgstr "选择一个目标数据类型"
-
-#: src/Controller/Admin/IndexController.php:138
-msgid ""
-"Cleaning data. This may take a while. You may refresh this page for status "
-"updates."
-msgstr "净化数据。这可能需要一段时间。您可以刷新此页查看状态更新。"

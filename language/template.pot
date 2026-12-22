@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2022-12-12 12:07-0500\n"
+"POT-Creation-Date: 2026-12-22 16:08-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -222,6 +222,12 @@ msgstr ""
 msgid "To"
 msgstr ""
 
+#: src/Controller/Admin/IndexController.php:149
+msgid ""
+"Cleaning data. This may take a while. You may refresh this page for status "
+"updates."
+msgstr ""
+
 #: src/Form/PrepareAuditForm.php:25
 msgid "Select the resource type to audit."
 msgstr ""
@@ -295,10 +301,4 @@ msgstr ""
 
 #: src/Form/PrepareAuditForm.php:141
 msgid "Select a target data type"
-msgstr ""
-
-#: src/Controller/Admin/IndexController.php:138
-msgid ""
-"Cleaning data. This may take a while. You may refresh this page for status "
-"updates."
 msgstr ""

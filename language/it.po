@@ -4,17 +4,17 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Giorgio Comai <g@giorgiocomai.eu>, 2021
+# Giorgio Comai <g@giorgiocomai.eu>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2022-12-12 12:07-0500\n"
+"POT-Creation-Date: 2026-12-22 16:08-0500\n"
 "PO-Revision-Date: 2020-07-08 22:19+0000\n"
-"Last-Translator: Giorgio Comai <g@giorgiocomai.eu>, 2021\n"
-"Language-Team: Italian (https://www.transifex.com/omeka/teams/14184/it/)\n"
+"Last-Translator: Giorgio Comai <g@giorgiocomai.eu>, 2026\n"
+"Language-Team: Italian (https://app.transifex.com/omeka/teams/14184/it/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -161,19 +161,19 @@ msgstr "Prepara una nuova verifica"
 
 #: view/data-cleaning/admin/index/index.phtml:12
 msgid "Job ID"
-msgstr "ID del lavoro"
+msgstr "ID dell'operazione"
 
 #: view/data-cleaning/admin/index/index.phtml:13
 msgid "Job status"
-msgstr "Stato del lavoro"
+msgstr "Stato dell'operazione"
 
 #: view/data-cleaning/admin/index/index.phtml:14
 msgid "Job started"
-msgstr "Lavoro iniziato"
+msgstr "Operazione iniziata"
 
 #: view/data-cleaning/admin/index/index.phtml:15
 msgid "Job ended"
-msgstr "Lavoro completato"
+msgstr "Operazione completata"
 
 #: view/data-cleaning/admin/index/index.phtml:16
 msgid "Auditor"
@@ -239,6 +239,14 @@ msgstr "Tipo di dati: %s (%s)"
 #: view/data-cleaning/admin/index/show-details.phtml:42
 msgid "To"
 msgstr "A"
+
+#: src/Controller/Admin/IndexController.php:149
+msgid ""
+"Cleaning data. This may take a while. You may refresh this page for status "
+"updates."
+msgstr ""
+"Pulizia dei dati in corso. Potrebbe impiegare un po' di tempo. Puoi "
+"ricaricare questa pagina per aggiornamenti sull'avanzamento."
 
 #: src/Form/PrepareAuditForm.php:25
 msgid "Select the resource type to audit."
@@ -325,11 +333,3 @@ msgstr ""
 #: src/Form/PrepareAuditForm.php:141
 msgid "Select a target data type"
 msgstr "Seleziona un tipo di dati per la destinazione"
-
-#: src/Controller/Admin/IndexController.php:138
-msgid ""
-"Cleaning data. This may take a while. You may refresh this page for status "
-"updates."
-msgstr ""
-"Pulizia dei dati in corso. Potrebbe impiegare un po' di tempo. Puoi "
-"ricaricare questa pagina per aggiornamenti sull'avanzamento."

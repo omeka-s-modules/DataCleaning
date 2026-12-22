@@ -1,4 +1,4 @@
-# DataCleaning
+# Data Cleaning
 
 An [Omeka S](https://omeka.org/s/) module for low-level auditing and cleaning of resource metadata. It is designed to prepare resource metadata for use in visualizations.
 

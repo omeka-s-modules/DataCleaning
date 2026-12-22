@@ -1,0 +1,331 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Martin Slavík <martin.d.slavik@gmail.com>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 16:08-0500\n"
+"PO-Revision-Date: 2020-07-08 22:19+0000\n"
+"Last-Translator: Martin Slavík <martin.d.slavik@gmail.com>, 2026\n"
+"Language-Team: Czech (https://app.transifex.com/omeka/teams/14184/cs/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=4; plural=(n == 1 && n % 1 == 0) ? 0 : (n >= 2 && n <= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;\n"
+
+#: view/data-cleaning/admin/index/audit.phtml:11
+#: view/data-cleaning/admin/index/audit.phtml:12
+#: view/data-cleaning/admin/index/audit.phtml:13
+#: view/data-cleaning/admin/index/audit.phtml:14
+#, php-format
+msgid "%s (%s)"
+msgstr "%s (%s)"
+
+#: view/data-cleaning/admin/index/audit.phtml:17
+#, php-format
+msgid ""
+"Please confirm the following changes:\n"
+"\n"
+"__CORRECTION_COUNT__ corrections\n"
+"__REMOVAL_COUNT__ removals\n"
+"\n"
+"From:\n"
+"  - Audit column: %s\n"
+"  - Property: %s\n"
+"  - Data type: %s\n"
+"To:\n"
+"  - Audit column: %s\n"
+"  - Property: %s\n"
+"  - Data type: %s"
+msgstr ""
+"Potvrďte prosím následující změny:\n"
+"\n"
+"Počet oprav: __CORRECTION_COUNT__\n"
+"Počet odstranění: __REMOVAL_COUNT__\n"
+"\n"
+"Odkud:\n"
+"  - Auditovaný sloupec: %s\n"
+"  - Vlastnost: %s\n"
+"  - Datový typ: %s\n"
+"Kam:\n"
+"  - Auditovaný sloupec: %s\n"
+"  - Vlastnost: %s\n"
+"  - Datový typ: %s"
+
+#: view/data-cleaning/admin/index/audit.phtml:38
+msgid "Audit data"
+msgstr "Audit dat"
+
+#: view/data-cleaning/admin/index/audit.phtml:38
+#: view/data-cleaning/admin/index/index.phtml:1
+#: view/data-cleaning/admin/index/prepare-audit.phtml:4
+msgid "Data Cleaning"
+msgstr "Čištění dat"
+
+#: view/data-cleaning/admin/index/audit.phtml:41
+msgid "Filter count"
+msgstr "Filtrovat podle počtu"
+
+#: view/data-cleaning/admin/index/audit.phtml:42
+#, php-format
+msgid "Filter %s"
+msgstr "Filtrovat %s"
+
+#: view/data-cleaning/admin/index/audit.phtml:43
+msgid "Rows: "
+msgstr "Řádky: "
+
+#: view/data-cleaning/admin/index/audit.phtml:46
+#, php-format
+msgid "You are auditing %s unique strings (%s total) from %s resources (%s)."
+msgstr "Provádíte audit – jedinečné řetězce: %s (celkem %s), zdroje: %s (%s)."
+
+#: view/data-cleaning/admin/index/audit.phtml:56
+msgid "Audit column"
+msgstr "Auditovaný sloupec"
+
+#: view/data-cleaning/admin/index/audit.phtml:58
+msgid "Data type"
+msgstr "Datový typ"
+
+#: view/data-cleaning/admin/index/audit.phtml:63
+msgid "From:"
+msgstr "Odkud:"
+
+#: view/data-cleaning/admin/index/audit.phtml:69
+msgid "To:"
+msgstr "Kam:"
+
+#: view/data-cleaning/admin/index/audit.phtml:82
+msgid "Loading audit table..."
+msgstr "Načítání tabulky auditu..."
+
+#: view/data-cleaning/admin/index/audit.phtml:84
+msgid "Copy all"
+msgstr "Kopírovat vše"
+
+#: view/data-cleaning/admin/index/audit.phtml:85
+msgid "Clear all"
+msgstr "Vymazat vše"
+
+#: view/data-cleaning/admin/index/audit.phtml:86
+msgid "Validate all"
+msgstr "Ověřit vše"
+
+#: view/data-cleaning/admin/index/audit.phtml:87
+msgid "Remove all"
+msgstr "Odstranit vše"
+
+#: view/data-cleaning/admin/index/audit.phtml:88
+msgid "Unremove all"
+msgstr "Zrušit všechna odstranění"
+
+#: view/data-cleaning/admin/index/audit.phtml:98
+msgid "Count"
+msgstr "Počet"
+
+#: view/data-cleaning/admin/index/audit.phtml:99
+#, php-format
+msgid "From: %s"
+msgstr "Odkud: %s"
+
+#: view/data-cleaning/admin/index/audit.phtml:100
+#, php-format
+msgid "To: %s"
+msgstr "Kam: %s"
+
+#: view/data-cleaning/admin/index/audit.phtml:112
+msgid "Copy"
+msgstr "Kopírovat"
+
+#: view/data-cleaning/admin/index/audit.phtml:114
+msgid "Validate"
+msgstr "Ověřit"
+
+#: view/data-cleaning/admin/index/index.phtml:1
+msgid "Past audits"
+msgstr "Minulé audity"
+
+#: view/data-cleaning/admin/index/index.phtml:3
+msgid "Prepare new audit"
+msgstr "Připravit nový audit"
+
+#: view/data-cleaning/admin/index/index.phtml:12
+msgid "Job ID"
+msgstr "ID úlohy"
+
+#: view/data-cleaning/admin/index/index.phtml:13
+msgid "Job status"
+msgstr "Stav úlohy"
+
+#: view/data-cleaning/admin/index/index.phtml:14
+msgid "Job started"
+msgstr "Spuštění úlohy"
+
+#: view/data-cleaning/admin/index/index.phtml:15
+msgid "Job ended"
+msgstr "Ukončení úlohy"
+
+#: view/data-cleaning/admin/index/index.phtml:16
+msgid "Auditor"
+msgstr "Auditor"
+
+#: view/data-cleaning/admin/index/index.phtml:39
+msgid "Not ended"
+msgstr "Nedokončeno"
+
+#: view/data-cleaning/admin/index/index.phtml:54
+msgid "There are no past audits."
+msgstr "Nejsou k dispozici žádné minulé audity."
+
+#: view/data-cleaning/admin/index/prepare-audit.phtml:4
+msgid "Prepare audit"
+msgstr "Připravit audit"
+
+#: view/data-cleaning/admin/index/show-details.phtml:8
+msgid "Audit details"
+msgstr "Podrobnosti auditu"
+
+#: view/data-cleaning/admin/index/show-details.phtml:10
+msgid "Overview"
+msgstr "Přehled"
+
+#: view/data-cleaning/admin/index/show-details.phtml:13
+#, php-format
+msgid "Auditing %s resources (%s)"
+msgstr "Auditované zdroje: %s (%s)"
+
+#: view/data-cleaning/admin/index/show-details.phtml:20
+#, php-format
+msgid "Making %s corrections"
+msgstr "Počet prováděných oprav: %s"
+
+#: view/data-cleaning/admin/index/show-details.phtml:26
+#, php-format
+msgid "Making %s removals"
+msgstr "Počet prováděných odstranění: %s"
+
+#: view/data-cleaning/admin/index/show-details.phtml:32
+msgid "From"
+msgstr "Odkud"
+
+#: view/data-cleaning/admin/index/show-details.phtml:35
+#: view/data-cleaning/admin/index/show-details.phtml:45
+#, php-format
+msgid "Audit column: %s"
+msgstr "Auditovaný sloupec: %s"
+
+#: view/data-cleaning/admin/index/show-details.phtml:36
+#: view/data-cleaning/admin/index/show-details.phtml:46
+#, php-format
+msgid "Property: %s (%s)"
+msgstr "Vlastnost: %s (%s)"
+
+#: view/data-cleaning/admin/index/show-details.phtml:37
+#: view/data-cleaning/admin/index/show-details.phtml:47
+#, php-format
+msgid "Data type: %s (%s)"
+msgstr "Datový typ: %s (%s)"
+
+#: view/data-cleaning/admin/index/show-details.phtml:42
+msgid "To"
+msgstr "Kam"
+
+#: src/Controller/Admin/IndexController.php:149
+msgid ""
+"Cleaning data. This may take a while. You may refresh this page for status "
+"updates."
+msgstr ""
+"Probíhá čištění dat. To může chvíli trvat. Pro aktualizaci stavu můžete tuto"
+" stránku obnovit."
+
+#: src/Form/PrepareAuditForm.php:25
+msgid "Select the resource type to audit."
+msgstr "Vyberte typ zdroje k auditu."
+
+#: src/Form/PrepareAuditForm.php:41
+msgid "Resource query"
+msgstr "Dotaz na zdroje"
+
+#: src/Form/PrepareAuditForm.php:42
+msgid ""
+"Enter a search query to filter the resources. No query means all resources."
+msgstr ""
+"Zadejte vyhledávací dotaz pro filtrování zdrojů. Bez dotazu jsou zahrnuty "
+"všechny zdroje."
+
+#: src/Form/PrepareAuditForm.php:50
+msgid "Select the property to audit."
+msgstr "Vyberte vlastnost k auditu."
+
+#: src/Form/PrepareAuditForm.php:64
+msgid "Select the column to audit."
+msgstr "Vyberte sloupec k auditu."
+
+#: src/Form/PrepareAuditForm.php:75
+msgid "Select an audit column"
+msgstr "Vyberte auditovaný sloupec"
+
+#: src/Form/PrepareAuditForm.php:83
+msgid "Select the data type to audit."
+msgstr "Vyberte datový typ k auditu."
+
+#: src/Form/PrepareAuditForm.php:90
+msgid "Select a data type"
+msgstr "Vyberte datový typ"
+
+#: src/Form/PrepareAuditForm.php:104
+msgid "Target property"
+msgstr "Cílová vlastnost"
+
+#: src/Form/PrepareAuditForm.php:105
+msgid ""
+"Select the property that corrections will be stored as. You do not need to "
+"select a target if it is the same as the property above."
+msgstr ""
+"Vyberte vlastnost, do které se budou opravy ukládat. Cílovou vlastnost "
+"nemusíte vybírat, pokud je stejná jako vlastnost výše."
+
+#: src/Form/PrepareAuditForm.php:110
+msgid "Select a target property"
+msgstr "Vyberte cílovou vlastnost"
+
+#: src/Form/PrepareAuditForm.php:117
+msgid "Target audit column"
+msgstr "Cílový auditovaný sloupec"
+
+#: src/Form/PrepareAuditForm.php:118
+msgid ""
+"Select the column that corrections will be stored in. You do not need to "
+"select a target if it is the same as the audit column above."
+msgstr ""
+"Vyberte sloupec, do kterého se budou opravy ukládat. Cílový sloupec nemusíte"
+" vybírat, pokud je stejný jako auditovaný sloupec výše."
+
+#: src/Form/PrepareAuditForm.php:128
+msgid "Select a target audit column"
+msgstr "Vyberte cílový auditovaný sloupec"
+
+#: src/Form/PrepareAuditForm.php:135
+msgid "Target data type"
+msgstr "Cílový datový typ"
+
+#: src/Form/PrepareAuditForm.php:136
+msgid ""
+"Select the data type that corrections will be stored as. You do not need to "
+"select a target if it is the same as the data type above."
+msgstr ""
+"Vyberte datový typ, jako který se budou opravy ukládat. Cílový datový typ "
+"nemusíte vybírat, pokud je stejný jako datový typ výše."
+
+#: src/Form/PrepareAuditForm.php:141
+msgid "Select a target data type"
+msgstr "Vyberte cílový datový typ"

@@ -1,0 +1,331 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Tomasz Sopylo <tomasz@sopylo.pl>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 16:08-0500\n"
+"PO-Revision-Date: 2020-07-08 22:19+0000\n"
+"Last-Translator: Tomasz Sopylo <tomasz@sopylo.pl>, 2026\n"
+"Language-Team: Polish (https://app.transifex.com/omeka/teams/14184/pl/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pl\n"
+"Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && (n%100<12 || n%100>14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
+
+#: view/data-cleaning/admin/index/audit.phtml:11
+#: view/data-cleaning/admin/index/audit.phtml:12
+#: view/data-cleaning/admin/index/audit.phtml:13
+#: view/data-cleaning/admin/index/audit.phtml:14
+#, php-format
+msgid "%s (%s)"
+msgstr "%s (%s)"
+
+#: view/data-cleaning/admin/index/audit.phtml:17
+#, php-format
+msgid ""
+"Please confirm the following changes:\n"
+"\n"
+"__CORRECTION_COUNT__ corrections\n"
+"__REMOVAL_COUNT__ removals\n"
+"\n"
+"From:\n"
+"  - Audit column: %s\n"
+"  - Property: %s\n"
+"  - Data type: %s\n"
+"To:\n"
+"  - Audit column: %s\n"
+"  - Property: %s\n"
+"  - Data type: %s"
+msgstr ""
+"Proszę potwierdzić następujące zmiany:\n"
+"\n"
+"__CORRECTION_COUNT__ poprawek\n"
+"__REMOVAL_COUNT__ usunięć\n"
+"\n"
+"Z:\n"
+"  - Kolumna audytu: %s\n"
+"  - Właściwość: %s\n"
+"  - Typ danych: %s\n"
+"Do:\n"
+"  - Kolumna audytu: %s\n"
+"  - Właściwość: %s\n"
+"  - Typ danych: %s"
+
+#: view/data-cleaning/admin/index/audit.phtml:38
+msgid "Audit data"
+msgstr "Dane audytu"
+
+#: view/data-cleaning/admin/index/audit.phtml:38
+#: view/data-cleaning/admin/index/index.phtml:1
+#: view/data-cleaning/admin/index/prepare-audit.phtml:4
+msgid "Data Cleaning"
+msgstr "Czyszczenie danych"
+
+#: view/data-cleaning/admin/index/audit.phtml:41
+msgid "Filter count"
+msgstr "Liczba filtrów"
+
+#: view/data-cleaning/admin/index/audit.phtml:42
+#, php-format
+msgid "Filter %s"
+msgstr "Filtr %s"
+
+#: view/data-cleaning/admin/index/audit.phtml:43
+msgid "Rows: "
+msgstr "Wiersze:"
+
+#: view/data-cleaning/admin/index/audit.phtml:46
+#, php-format
+msgid "You are auditing %s unique strings (%s total) from %s resources (%s)."
+msgstr "Audytujesz %s unikalnych ciągów (%s łącznie) z %s zasobów (%s)."
+
+#: view/data-cleaning/admin/index/audit.phtml:56
+msgid "Audit column"
+msgstr "Kolumna audytu"
+
+#: view/data-cleaning/admin/index/audit.phtml:58
+msgid "Data type"
+msgstr "Typ danych"
+
+#: view/data-cleaning/admin/index/audit.phtml:63
+msgid "From:"
+msgstr "Z:"
+
+#: view/data-cleaning/admin/index/audit.phtml:69
+msgid "To:"
+msgstr "Do:"
+
+#: view/data-cleaning/admin/index/audit.phtml:82
+msgid "Loading audit table..."
+msgstr "Ładowanie tabeli audytu..."
+
+#: view/data-cleaning/admin/index/audit.phtml:84
+msgid "Copy all"
+msgstr "Skopiuj wszystko"
+
+#: view/data-cleaning/admin/index/audit.phtml:85
+msgid "Clear all"
+msgstr "Wyczyść wszystko"
+
+#: view/data-cleaning/admin/index/audit.phtml:86
+msgid "Validate all"
+msgstr "Zatwierdź wszystko"
+
+#: view/data-cleaning/admin/index/audit.phtml:87
+msgid "Remove all"
+msgstr "Usuń wszystko"
+
+#: view/data-cleaning/admin/index/audit.phtml:88
+msgid "Unremove all"
+msgstr "Przywróć wszystko"
+
+#: view/data-cleaning/admin/index/audit.phtml:98
+msgid "Count"
+msgstr "Liczba"
+
+#: view/data-cleaning/admin/index/audit.phtml:99
+#, php-format
+msgid "From: %s"
+msgstr "Od: %s"
+
+#: view/data-cleaning/admin/index/audit.phtml:100
+#, php-format
+msgid "To: %s"
+msgstr "Do: %s"
+
+#: view/data-cleaning/admin/index/audit.phtml:112
+msgid "Copy"
+msgstr "Kopiuj"
+
+#: view/data-cleaning/admin/index/audit.phtml:114
+msgid "Validate"
+msgstr "Waliduj"
+
+#: view/data-cleaning/admin/index/index.phtml:1
+msgid "Past audits"
+msgstr "Poprzednie audyty"
+
+#: view/data-cleaning/admin/index/index.phtml:3
+msgid "Prepare new audit"
+msgstr "Przygotuj nowy audyt"
+
+#: view/data-cleaning/admin/index/index.phtml:12
+msgid "Job ID"
+msgstr "Identyfikator stanowiska"
+
+#: view/data-cleaning/admin/index/index.phtml:13
+msgid "Job status"
+msgstr "Status pracy"
+
+#: view/data-cleaning/admin/index/index.phtml:14
+msgid "Job started"
+msgstr "Zadanie rozpoczęte"
+
+#: view/data-cleaning/admin/index/index.phtml:15
+msgid "Job ended"
+msgstr "Zakończenie zadania"
+
+#: view/data-cleaning/admin/index/index.phtml:16
+msgid "Auditor"
+msgstr "Audytor"
+
+#: view/data-cleaning/admin/index/index.phtml:39
+msgid "Not ended"
+msgstr "Nie zakończono"
+
+#: view/data-cleaning/admin/index/index.phtml:54
+msgid "There are no past audits."
+msgstr "Nie ma żadnych przeszłych audytów."
+
+#: view/data-cleaning/admin/index/prepare-audit.phtml:4
+msgid "Prepare audit"
+msgstr "Przygotuj audyt"
+
+#: view/data-cleaning/admin/index/show-details.phtml:8
+msgid "Audit details"
+msgstr "Szczegóły audytu"
+
+#: view/data-cleaning/admin/index/show-details.phtml:10
+msgid "Overview"
+msgstr "Przegląd"
+
+#: view/data-cleaning/admin/index/show-details.phtml:13
+#, php-format
+msgid "Auditing %s resources (%s)"
+msgstr "Audytowanie zasobów %s (%s)"
+
+#: view/data-cleaning/admin/index/show-details.phtml:20
+#, php-format
+msgid "Making %s corrections"
+msgstr "Dokonywanie poprawek %s"
+
+#: view/data-cleaning/admin/index/show-details.phtml:26
+#, php-format
+msgid "Making %s removals"
+msgstr "Dokonywanie usunięć %s"
+
+#: view/data-cleaning/admin/index/show-details.phtml:32
+msgid "From"
+msgstr "Z Od"
+
+#: view/data-cleaning/admin/index/show-details.phtml:35
+#: view/data-cleaning/admin/index/show-details.phtml:45
+#, php-format
+msgid "Audit column: %s"
+msgstr "Kolumna audytu: %s"
+
+#: view/data-cleaning/admin/index/show-details.phtml:36
+#: view/data-cleaning/admin/index/show-details.phtml:46
+#, php-format
+msgid "Property: %s (%s)"
+msgstr "Właściwość: %s (%s)"
+
+#: view/data-cleaning/admin/index/show-details.phtml:37
+#: view/data-cleaning/admin/index/show-details.phtml:47
+#, php-format
+msgid "Data type: %s (%s)"
+msgstr "Typ danych: %s (%s)"
+
+#: view/data-cleaning/admin/index/show-details.phtml:42
+msgid "To"
+msgstr "Aby"
+
+#: src/Controller/Admin/IndexController.php:149
+msgid ""
+"Cleaning data. This may take a while. You may refresh this page for status "
+"updates."
+msgstr ""
+"Czyszczenie danych. Może to potrwać chwilę. Możesz odświeżyć tę stronę, aby "
+"uzyskać aktualizacje statusu."
+
+#: src/Form/PrepareAuditForm.php:25
+msgid "Select the resource type to audit."
+msgstr "Wybierz typ zasobu do audytu."
+
+#: src/Form/PrepareAuditForm.php:41
+msgid "Resource query"
+msgstr "Zapytanie zasobów"
+
+#: src/Form/PrepareAuditForm.php:42
+msgid ""
+"Enter a search query to filter the resources. No query means all resources."
+msgstr ""
+"Wprowadź zapytanie wyszukiwania, aby filtrować zasoby. Brak zapytania "
+"oznacza wszystkie zasoby."
+
+#: src/Form/PrepareAuditForm.php:50
+msgid "Select the property to audit."
+msgstr "Wybierz nieruchomość do audytu."
+
+#: src/Form/PrepareAuditForm.php:64
+msgid "Select the column to audit."
+msgstr "Wybierz kolumnę do audytu."
+
+#: src/Form/PrepareAuditForm.php:75
+msgid "Select an audit column"
+msgstr "Wybierz kolumnę audytu"
+
+#: src/Form/PrepareAuditForm.php:83
+msgid "Select the data type to audit."
+msgstr "Wybierz typ danych do audytu."
+
+#: src/Form/PrepareAuditForm.php:90
+msgid "Select a data type"
+msgstr "Wybierz typ danych"
+
+#: src/Form/PrepareAuditForm.php:104
+msgid "Target property"
+msgstr "Właściwość docelowa"
+
+#: src/Form/PrepareAuditForm.php:105
+msgid ""
+"Select the property that corrections will be stored as. You do not need to "
+"select a target if it is the same as the property above."
+msgstr ""
+"Wybierz właściwość, w której poprawki będą przechowywane. Nie musisz "
+"wybierać celu, jeśli jest taki sam jak powyższa właściwość."
+
+#: src/Form/PrepareAuditForm.php:110
+msgid "Select a target property"
+msgstr "Wybierz właściwość docelową"
+
+#: src/Form/PrepareAuditForm.php:117
+msgid "Target audit column"
+msgstr "Kolumna audytu docelowego"
+
+#: src/Form/PrepareAuditForm.php:118
+msgid ""
+"Select the column that corrections will be stored in. You do not need to "
+"select a target if it is the same as the audit column above."
+msgstr ""
+"Wybierz kolumnę, w której będą przechowywane poprawki. Nie musisz wybierać "
+"celu, jeśli jest taki sam jak kolumna audytu powyżej."
+
+#: src/Form/PrepareAuditForm.php:128
+msgid "Select a target audit column"
+msgstr "Wybierz kolumnę audytu docelowego"
+
+#: src/Form/PrepareAuditForm.php:135
+msgid "Target data type"
+msgstr "Typ danych docelowych"
+
+#: src/Form/PrepareAuditForm.php:136
+msgid ""
+"Select the data type that corrections will be stored as. You do not need to "
+"select a target if it is the same as the data type above."
+msgstr ""
+"Wybierz typ danych, w którym będą przechowywane poprawki. Nie musisz "
+"wybierać celu, jeśli jest taki sam jak powyższy typ danych."
+
+#: src/Form/PrepareAuditForm.php:141
+msgid "Select a target data type"
+msgstr "Wybierz docelowy typ danych"
