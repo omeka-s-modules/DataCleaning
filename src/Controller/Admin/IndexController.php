@@ -134,6 +134,17 @@ class IndexController extends AbstractActionController
         $formData = $form->getData();
         unset($formData['auditform_csrf']);
 
+        // The corrections and removals hold the strings being cleaned, which
+        // can be any text, markup included. Store them with <, >, &, and
+        // quotation marks written as JSON \u escapes, and every other
+        // character as it was sent, so that the job's stored arguments hold
+        // no markup wherever they are shown. The job decodes them to the same
+        // strings. A field that is not JSON is stored as null.
+        $flags = JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT
+            | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES;
+        $formData['corrections'] = json_encode(json_decode($formData['corrections'], true), $flags);
+        $formData['removals'] = json_encode(json_decode($formData['removals'], true), $flags);
+
         $job = $this->jobDispatcher()->dispatch(CleanDataJob::class, $formData);
         $this->messenger()->addSuccess('Cleaning data. This may take a while. You may refresh this page for status updates.'); // @translate
 

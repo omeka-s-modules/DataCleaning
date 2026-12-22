@@ -12,7 +12,7 @@ $controllerMap = [
         <?php echo sprintf(
             $this->translate('Auditing %s resources (%s)'),
             $this->hyperlink(count($resourceIds), $this->url('admin/default', ['controller' => $controllerMap[$resourceName], 'action' => 'browse'], ['query' => $resourceQuery])),
-            $resourceName
+            $this->escapeHtml($resourceName)
         ); ?>
     </div>
     <div class="value">
@@ -32,9 +32,9 @@ $controllerMap = [
     <h4><?php echo $this->translate('From'); ?></h4>
     <div class="value">
         <ul>
-            <li><?php echo sprintf($this->translate('Audit column: %s'), $auditColumn); ?></li>
-            <li><?php echo sprintf($this->translate('Property: %s (%s)'), $property->label(), $property->term()); ?></li>
-            <li><?php echo sprintf($this->translate('Data type: %s (%s)'), $dataType->getLabel(), $dataType->getName()); ?></li>
+            <li><?php echo $this->escapeHtml(sprintf($this->translate('Audit column: %s'), $auditColumn)); ?></li>
+            <li><?php echo $this->escapeHtml(sprintf($this->translate('Property: %s (%s)'), $property->label(), $property->term())); ?></li>
+            <li><?php echo $this->escapeHtml(sprintf($this->translate('Data type: %s (%s)'), $dataType->getLabel(), $dataType->getName())); ?></li>
         </ul>
     </div>
 </div>
@@ -42,9 +42,9 @@ $controllerMap = [
     <h4><?php echo $this->translate('To'); ?></h4>
     <div class="value">
         <ul>
-            <li><?php echo sprintf($this->translate('Audit column: %s'), $targetAuditColumn); ?></li>
-            <li><?php echo sprintf($this->translate('Property: %s (%s)'), $targetProperty->label(), $targetProperty->term()); ?></li>
-            <li><?php echo sprintf($this->translate('Data type: %s (%s)'), $targetDataType->getLabel(), $targetDataType->getName()); ?></li>
+            <li><?php echo $this->escapeHtml(sprintf($this->translate('Audit column: %s'), $targetAuditColumn)); ?></li>
+            <li><?php echo $this->escapeHtml(sprintf($this->translate('Property: %s (%s)'), $targetProperty->label(), $targetProperty->term())); ?></li>
+            <li><?php echo $this->escapeHtml(sprintf($this->translate('Data type: %s (%s)'), $targetDataType->getLabel(), $targetDataType->getName())); ?></li>
         </ul>
     </div>
 </div>

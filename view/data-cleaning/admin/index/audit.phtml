@@ -47,7 +47,7 @@ To:
     $stringsUniqueCount,
     $stringsTotalCount,
     $this->hyperlink(count($resourceIds), $this->url('admin/default', ['controller' => $controllerMap[$resourceName], 'action' => 'browse'], ['query' => $resourceQuery]), ['target' => '_blank']),
-    $resourceName
+    $this->escapeHtml($resourceName)
 ); ?></div>
 <table>
     <thead>
@@ -61,15 +61,15 @@ To:
     <tbody>
         <tr>
             <th scope="row"><?php echo $this->translate('From:'); ?></th>
-            <td><?php echo $auditColumn; ?></td>
-            <td><?php echo $propertyLabelTerm; ?></td>
-            <td><?php echo $dataTypeLabelName; ?></td>
+            <td><?php echo $this->escapeHtml($auditColumn); ?></td>
+            <td><?php echo $this->escapeHtml($propertyLabelTerm); ?></td>
+            <td><?php echo $this->escapeHtml($dataTypeLabelName); ?></td>
         </tr>
         <tr>
             <th scope="row"><?php echo $this->translate('To:'); ?></th>
-            <td><?php echo $targetAuditColumn; ?></td>
-            <td><?php echo $targetPropertyLabelTerm; ?></td>
-            <td><?php echo $targetDataTypeLabelName; ?></td>
+            <td><?php echo $this->escapeHtml($targetAuditColumn); ?></td>
+            <td><?php echo $this->escapeHtml($targetPropertyLabelTerm); ?></td>
+            <td><?php echo $this->escapeHtml($targetDataTypeLabelName); ?></td>
         </tr>
     </tbody>
 </table>
@@ -96,8 +96,8 @@ To:
             <thead>
                 <tr>
                     <th><?php echo $this->translate('Count'); ?></th>
-                    <th><?php echo sprintf($this->translate('From: %s'), $auditColumn); ?></th>
-                    <th><?php echo sprintf($this->translate('To: %s'), $targetAuditColumn); ?></th>
+                    <th><?php echo $this->escapeHtml(sprintf($this->translate('From: %s'), $auditColumn)); ?></th>
+                    <th><?php echo $this->escapeHtml(sprintf($this->translate('To: %s'), $targetAuditColumn)); ?></th>
                     <th><?php echo $this->translate('Remove'); ?></th>
                 </tr>
             </thead>
